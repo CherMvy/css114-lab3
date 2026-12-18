@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Under the Sea in Luneta</title>
+<style>
+  /* Colors: navy #001f54, dark blue #0b2a5b, section blue #123a7a, blue #1e6fd9, light blue #cfe3ff */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #0b2a5b;
+    color: white;
+    line-height: 1.6;
+  }
+
+  /* HEADER */
+  .header {
+    background-color: #001f54;
+    text-align: center;
+    padding: 24px 16px 12px 16px;
+  }
+  .logo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: block;
+    margin: 0 auto 10px auto;
+  }
+  .header h1 { margin: 6px 0 4px 0; font-size: 32px; }
+  .header p { margin: 0 0 14px 0; color: #cfe3ff; }
+
+  /* MENU */
+  .menu { padding-bottom: 6px; }
+  .menu a {
+    color: white;
+    background-color: #1e6fd9;
+    text-decoration: none;
+    padding: 8px 18px;
+    margin: 4px;
+    display: inline-block;
+  }
+
+  /* SECTIONS */
+  .home, .about, .gallery, .contact {
+    padding: 40px 16px;
+    text-align: center;
+  }
+  .about, .contact { background-color: #123a7a; }
+  .section-inner { max-width: 800px; margin: 0 auto; }
+  h2 { color: #cfe3ff; margin-top: 0; }
+
+  /* HOME */
+  .featured {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: cover;
+    box-sizing: border-box;
+    margin: 20px auto;
+    border: 3px solid #1e6fd9;
+  }
+  .button {
+    background-color: #1e6fd9;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+  }
+
+  /* ABOUT */
+  .about p { text-align: left; }
+
+  /* GALLERY: all pictures are the same size */
+  .photo {
+    display: inline-block;
+    width: 280px;
+    max-width: 100%;
+    margin: 12px;
+    vertical-align: top;
+  }
+  .photo-img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    box-sizing: border-box;
+    border: 3px solid #1e6fd9;
+  }
+  /* hover effect */
+  .photo-img:hover { transform: scale(1.08); }
+  .caption { margin: 8px 0 0 0; color: #cfe3ff; }
+
+  /* CONTACT */
+  .contact p { margin: 6px 0; }
+
+  /* FOOTER */
+  .footer {
+    background-color: #001f54;
+    text-align: center;
+    padding: 20px 16px;
+  }
+  .footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <img class="logo" src="logo.jpg" alt="Website logo">
+  <h1>Under the Sea in Luneta</h1>
+  <p>A day with the fish at Manila Ocean Park</p>
+  <div class="menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<div class="home" id="home">
+  <div class="section-inner">
+    <h2>Home</h2>
+    <p>Welcome to my favorite place, Manila Ocean Park. It is an oceanarium in the middle of Manila where you can walk through an underwater tunnel and see fish all around you.</p>
+    <img class="featured" src="photo1.jpg" alt="A glass tunnel with sharks and fish swimming overhead">
+    <p>Thank you for visiting my page. I hope you enjoy it as much as I enjoyed the park.</p>
+    <button type="button" class="button">Plan a Visit</button>
+  </div>
+</div>
+
+<div class="about" id="about">
+  <div class="section-inner">
+    <h2>About</h2>
+    <p>Manila Ocean Park is found behind the Quirino Grandstand in Luneta, inside Rizal Park in Ermita, Manila. It is easy to find because it is right next to one of the most famous parks in the city.</p>
+    <p>Construction of the park started in April 2007, and it opened on March 1, 2008. The oceanarium has a hotel, Hotel H2O, built above it. The park is owned by China Oceanis Philippines.</p>
+    <p>I like Manila Ocean Park because I love fish. During the pandemic, I bought just one guppy, and it slowly multiplied until I had many different kinds of fish and became a breeder. When I first visited Manila Ocean Park, I was amazed, and it made me appreciate the beauty of fish even more.</p>
+  </div>
+</div>
+
+<div class="gallery" id="gallery">
+  <div class="section-inner">
+    <h2>Gallery</h2>
+    <div class="photo"><img class="photo-img" src="photo1.jpg" alt="A glass tunnel with sharks and fish swimming overhead"><p class="caption">Underwater Tunnel</p></div>
+    <div class="photo"><img class="photo-img" src="photo2.jpg" alt="Glowing jellyfish inside tall round tanks"><p class="caption">Jellyfish Tanks</p></div>
+    <div class="photo"><img class="photo-img" src="photo3.jpg" alt="Colorful glowing lights and displays in a dark room"><p class="caption">Nature Museum</p></div>
+    <div class="photo"><img class="photo-img" src="photo4.jpg" alt="A group of penguins standing on a rocky floor"><p class="caption">Penguins</p></div>
+    <div class="photo"><img class="photo-img" src="photo5.jpg" alt="A sea lion resting at the edge of a pool"><p class="caption">Sea Lion</p></div>
+    <div class="photo"><img class="photo-img" src="photo6.jpg" alt="Sharks resting at the bottom of a large tank"><p class="caption">Sharks</p></div>
+  </div>
+</div>
+
+<div class="contact" id="contact">
+  <div class="section-inner">
+    <h2>Contact</h2>
+    <p>Address: Behind Quirino Grandstand, Luneta, Ermita, Manila</p>
+    <p>Website: manilaoceanpark.com</p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>REYES, JOHN MELVY</p>
+  <p>1 CS B</p>
+  <p>&copy; 2026 My Favorite Place. All rights reserved.</p>
+</div>
+</body>
+</html>
